@@ -4,5 +4,5 @@ http://git.cworth.org/git/fips
 
 Grafips adds some metrics to fips, and exposes them over a socket to the Grafips gui running on a separate system.
 
-[building]
-[TODO]
+[[building]]
+[[TODO]]
