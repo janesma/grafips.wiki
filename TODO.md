@@ -7,4 +7,4 @@
 | Improve CPU Frequency metrics             |             10 |          | As per HW team, sysfs is not reliable.  A mechanism is needed to read MSRs.                  |               |
 | Button to add graphs at runtime           |              6 |          | Right now, the number of buttons is fixed at 4                                               |               |
 | Improved detection of IP for subscription |              2 |          | the current mechanism uses MDNS (hostname.local).  This doesn't work if there is no network. |               |
-|                                           |                |          |                                                                                              |               |
+| Add screen shots to wiki                  |              1 |          |                                                                                              |               |
