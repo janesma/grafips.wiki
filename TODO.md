@@ -1,7 +1,7 @@
 | Feature                                   | Estimate (1-10 | Status   | Comments                                                                                     | User Requests |
 | ---------------------------------         | -------------- | -------- | --------                                                                                     | ----          |
-| rate-limit gpu metrics                    |              3 |          |                                                                                              |               |
 | Test with real games                      |              8 |          |                                                                                              |               |
+| bug: resize furmark stops gpu metrics     |              ? |          | wireframe also causes this, maybe it's an overflow, or happen when gpu is busy?              |               |
 | add argument to fips for port             |              2 |          |                                                                                              |               |
 | control over metrics rate                 |              6 |          |                                                                                              |               |
 | save metrics data as text                 |              4 |          |                                                                                              | Ken Graunke   |
@@ -18,4 +18,5 @@
 | Improve CPU Frequency metrics             |             10 |          | As per HW team, sysfs is not reliable.  A mechanism is needed to read MSRs.                  |               |
 | Add longer description of metrics         |              3 | Done     |                                                                                              |               |
 | Update GPU metrics to latest              |              3 | Done     | Robert Bragg fixed regressions, created HSW branches, some metrics are zero                  |               |
+| rate-limit gpu metrics                    |              3 | Done     |                                                                                              |               |
 | Improved detection of IP for subscription |              2 | Done     | the current mechanism uses MDNS (hostname.local).  This doesn't work if there is no network. |               |
