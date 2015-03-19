@@ -3,7 +3,6 @@
 | Test with real games                      |              8 | in progress |                                                                                              |               |
 | control over metrics rate                 |              6 |             |                                                                                              |               |
 | save metrics data as text                 |              4 |             |                                                                                              | Ken Graunke   |
-| bug: metrics drop on group switch         |              ? |             | this probably has to do with the gpu metrics api                                             |               |
 | Analyze performance of publishers         |              4 |             |                                                                                              |               |
 | Improve graph line smoothing              |              8 |             |                                                                                              |               |
 | display memory consumption                |              5 |             |                                                                                              |               |
@@ -14,6 +13,7 @@
 | pause fips until grafips connects         |              1 |             |                                                                                              |               |
 | add pause control                         |              7 |             |                                                                                              |               |
 | Improve CPU Frequency metrics             |             10 |             | As per HW team, sysfs is not reliable.  A mechanism is needed to read MSRs.                  |               |
+| bug: metrics drop on group switch         |              5 | done        | this probably has to do with the gpu metrics api                                             |               |
 | Use RDTCS for timestamps                  |              3 | done        | metrics based on clock_gettime show variance that is not seen in gpu metrics                 |               |
 | add argument to fips for port             |              2 | done        |                                                                                              |               |
 | bug: resize furmark stops gpu metrics     |              5 | done        | wireframe also causes this, probably it's an overflow in the graph                           |               |
