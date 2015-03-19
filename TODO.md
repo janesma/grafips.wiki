@@ -1,9 +1,6 @@
 | Feature                                   | Estimate (1-10 | Status      | Comments                                                                                     | User Requests |
 | ---------------------------------         | -------------- | --------    | --------                                                                                     | ----          |
 | Test with real games                      |              8 | in progress |                                                                                              |               |
-| bug: resize furmark stops gpu metrics     |              ? |             | wireframe also causes this, probably it's an overflow in the graph                           |               |
-| add argument to fips for port             |              2 |             |                                                                                              |               |
-| Use RDTCS for timestamps                  |              3 |             | metrics based on clock_gettime show variance that is not seen in gpu metrics                 |               |
 | control over metrics rate                 |              6 |             |                                                                                              |               |
 | save metrics data as text                 |              4 |             |                                                                                              | Ken Graunke   |
 | bug: metrics drop on group switch         |              ? |             | this probably has to do with the gpu metrics api                                             |               |
@@ -17,6 +14,9 @@
 | pause fips until grafips connects         |              1 |             |                                                                                              |               |
 | add pause control                         |              7 |             |                                                                                              |               |
 | Improve CPU Frequency metrics             |             10 |             | As per HW team, sysfs is not reliable.  A mechanism is needed to read MSRs.                  |               |
+| Use RDTCS for timestamps                  |              3 | done        | metrics based on clock_gettime show variance that is not seen in gpu metrics                 |               |
+| add argument to fips for port             |              2 | done        |                                                                                              |               |
+| bug: resize furmark stops gpu metrics     |              5 | done        | wireframe also causes this, probably it's an overflow in the graph                           |               |
 | implement dispatch mechanism              |              3 | done        | synmark crashes on glLinkProgram                                                             |               |
 | Add longer description of metrics         |              3 | Done        |                                                                                              |               |
 | Update GPU metrics to latest              |              3 | Done        | Robert Bragg fixed regressions, created HSW branches, some metrics are zero                  |               |
