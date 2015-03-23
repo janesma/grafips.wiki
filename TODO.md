@@ -1,18 +1,24 @@
 | Feature                                   | Estimate (1-10 | Status      | Comments                                                                                     | User Requests |
 | ---------------------------------         | -------------- | --------    | --------                                                                                     | ----          |
 | Test with real games                      |              8 | in progress |                                                                                              |               |
-| control over metrics rate                 |              6 |             |                                                                                              |               |
+| specify host/port on cmdline              |              1 |             | current window is annoying                                                                   |               |
+| bug: cpu control doesn't throttle cores   |              3 |             | this used to work.                                                                           |               |
 | save metrics data as text                 |              4 |             |                                                                                              | Ken Graunke   |
+| display gpu metrics with max as percents  |              5 |             | the metrics.xml specifies some formulas for max, we should use them.                         |               |
+| control over metrics rate                 |              6 |             |                                                                                              |               |
+| display memory consumption                |              5 |             |                                                                                              |               |
 | Analyze performance of publishers         |              4 |             |                                                                                              |               |
 | Improve graph line smoothing              |              8 |             |                                                                                              |               |
-| display memory consumption                |              5 |             |                                                                                              |               |
 | Button to add graphs at runtime           |              6 |             | Right now, the number of buttons is fixed at 4                                               |               |
 | Add screen shots to wiki                  |              1 |             |                                                                                              |               |
 | bug: intermittent crash on launch         |              ? |             |                                                                                              |               |
 | resize metric list width                  |              3 |             |                                                                                              |               |
 | pause fips until grafips connects         |              1 |             |                                                                                              |               |
 | add pause control                         |              7 |             |                                                                                              |               |
+| allow disabling apicontrol                |              1 |             | if api interposition is breaking a game, you still should be able to get the metrics         |               |
 | Improve CPU Frequency metrics             |             10 |             | As per HW team, sysfs is not reliable.  A mechanism is needed to read MSRs.                  |               |
+| restore 1x1, wireframe when done          |              2 | done        | if a target is not setting this state, then you can't de-select the experiment               |               |
+| bug: textures for pbo                     |              3 | done        | if a texture is bound to a framebuffer, it can't be 2x2 (see terrain)                        |               |
 | bug: metrics drop on group switch         |              5 | done        | this probably has to do with the gpu metrics api                                             |               |
 | Use RDTCS for timestamps                  |              3 | done        | metrics based on clock_gettime show variance that is not seen in gpu metrics                 |               |
 | add argument to fips for port             |              2 | done        |                                                                                              |               |
