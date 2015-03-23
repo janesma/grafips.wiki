@@ -1,8 +1,6 @@
 | Feature                                   | Estimate (1-10 | Status      | Comments                                                                                     | User Requests |
 | ---------------------------------         | -------------- | --------    | --------                                                                                     | ----          |
 | Test with real games                      |              8 | in progress |                                                                                              |               |
-| specify host/port on cmdline              |              1 |             | current window is annoying                                                                   |               |
-| bug: cpu control doesn't throttle cores   |              3 |             | this used to work.                                                                           |               |
 | save metrics data as text                 |              4 |             |                                                                                              | Ken Graunke   |
 | display gpu metrics with max as percents  |              5 |             | the metrics.xml specifies some formulas for max, we should use them.                         |               |
 | control over metrics rate                 |              6 |             |                                                                                              |               |
@@ -17,6 +15,8 @@
 | add pause control                         |              7 |             |                                                                                              |               |
 | allow disabling apicontrol                |              1 |             | if api interposition is breaking a game, you still should be able to get the metrics         |               |
 | Improve CPU Frequency metrics             |             10 |             | As per HW team, sysfs is not reliable.  A mechanism is needed to read MSRs.                  |               |
+| bug: cpu control doesn't throttle cores   |              3 | done        | this used to work. Testing again, it still seems to work.                                    |               |
+| specify host/port on cmdline              |              1 | done        | current window is annoying                                                                   |               |
 | restore 1x1, wireframe when done          |              2 | done        | if a target is not setting this state, then you can't de-select the experiment               |               |
 | bug: textures for pbo                     |              3 | done        | if a texture is bound to a framebuffer, it can't be 2x2 (see terrain)                        |               |
 | bug: metrics drop on group switch         |              5 | done        | this probably has to do with the gpu metrics api                                             |               |
