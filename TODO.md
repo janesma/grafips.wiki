@@ -4,7 +4,6 @@
 | save metrics data as text                 |              4 |             |                                                                                              | Ken Graunke   |
 | display gpu metrics with max as percents  |              5 |             | the metrics.xml specifies some formulas for max, we should use them.                         |               |
 | control over metrics rate                 |              6 |             |                                                                                              |               |
-| display memory consumption                |              5 |             |                                                                                              |               |
 | Analyze performance of publishers         |              4 |             |                                                                                              |               |
 | Improve graph line smoothing              |              8 |             |                                                                                              |               |
 | Button to add graphs at runtime           |              6 |             | Right now, the number of buttons is fixed at 4                                               |               |
@@ -15,6 +14,7 @@
 | add pause control                         |              7 |             |                                                                                              |               |
 | allow disabling apicontrol                |              1 |             | if api interposition is breaking a game, you still should be able to get the metrics         |               |
 | Improve CPU Frequency metrics             |             10 |             | As per HW team, sysfs is not reliable.  A mechanism is needed to read MSRs.                  |               |
+| display memory consumption                |              5 | done        |                                                                                              |               |
 | bug: cpu control doesn't throttle cores   |              3 | done        | this used to work. Testing again, it still seems to work.                                    |               |
 | specify host/port on cmdline              |              1 | done        | current window is annoying                                                                   |               |
 | restore 1x1, wireframe when done          |              2 | done        | if a target is not setting this state, then you can't de-select the experiment               |               |
