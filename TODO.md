@@ -1,7 +1,6 @@
 | Feature                                   | Estimate (1-10 | Status      | Comments                                                                                     | User Requests |
 | ---------------------------------         | -------------- | --------    | --------                                                                                     | ----          |
 | Test with real games                      |              8 | in progress |                                                                                              |               |
-| save metrics data as text                 |              4 |             |                                                                                              | Ken Graunke   |
 | display gpu metrics with max as percents  |              5 |             | the metrics.xml specifies some formulas for max, we should use them.                         |               |
 | control over metrics rate                 |              6 |             |                                                                                              |               |
 | Analyze performance of publishers         |              4 |             |                                                                                              |               |
@@ -14,6 +13,7 @@
 | add pause control                         |              7 |             |                                                                                              |               |
 | allow disabling apicontrol                |              1 |             | if api interposition is breaking a game, you still should be able to get the metrics         |               |
 | Improve CPU Frequency metrics             |             10 |             | As per HW team, sysfs is not reliable.  A mechanism is needed to read MSRs.                  |               |
+| save metrics data as text                 |              4 | done        |                                                                                              | Ken Graunke   |
 | display memory consumption                |              5 | done        |                                                                                              |               |
 | bug: cpu control doesn't throttle cores   |              3 | done        | this used to work. Testing again, it still seems to work.                                    |               |
 | specify host/port on cmdline              |              1 | done        | current window is annoying                                                                   |               |
