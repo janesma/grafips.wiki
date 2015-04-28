@@ -19,11 +19,11 @@ should change soon:
    a socket for grafips display
  - kernel: build Robert Bragg's kernel which provides the counter data
    for Haswell (only).  Use wip/rib/oa-hsw-stable branch for 3.19 at
-   https://git-amr-2.devtools.intel.com/gerrit/gitweb?p=otc_gen_graphics-drm-private.git
- - libdrm:  build wip/rib/oa branch at:
-   https://git-amr-1.devtools.intel.com/gerrit/gitweb?p=otc_gen_graphics-libdrm.git   
+   https://github.com/rib/linux
+ - libdrm:  build wip/rib/oa-hsw-stable branch at:
+   https://github.com/rib/drm
  - Mesa: build wip/rib/oa-hsw-stable at 
-   https://git-amr-1.devtools.intel.com/gerrit/gitweb?p=otc_gen_graphics-mesa.git
+   https://github.com/rib/mesa
 
 Boot with Robert's kernel, and set LIBGL_DRIVERS_PATH and
 LD_LIBRARY_PATH before launching fips.
