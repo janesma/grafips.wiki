@@ -10,7 +10,7 @@ Please let me know if this list needs to be improved:
  - qt5-default
  - protobuf-compiler
  - libprotobuf-dev
- - libwaffle-dev
+ - libwaffle-dev  [[waffle on ubuntu]]
  - libgtest-dev
  - libgles2-mesa-dev
 
