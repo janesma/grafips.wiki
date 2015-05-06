@@ -2,7 +2,7 @@
 | ---------------------------------         | -------------- | --------    | --------                                                                                            | ----          |
 | Test with real games                      |              8 | in progress |                                                                                                     |               |
 | bug: switching metrics groups             |              6 |             | if you switch groups (eg select gpu duration, then unselect and select a group 2, metrics disappear |               |
-| bug: daimler injection broken for fips    |              6 |             | also broken for apitrace                                                                            |               |
+| bug: automotive benchmark injection broken for fips    |              6 |             | also broken for apitrace                                                                            |               |
 | display gpu metrics with max as percents  |              5 |             | the metrics.xml specifies some formulas for max, we should use them.                                |               |
 | control over metrics rate                 |              6 |             |                                                                                                     |               |
 | Analyze performance of publishers         |              4 |             |                                                                                                     |               |
