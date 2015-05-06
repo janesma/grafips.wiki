@@ -27,7 +27,7 @@ Other dependecies.  At the moment grafips relies on the Intel-only teamforge rep
 should change soon:
  - fips: build my publisher branch of fips at:
    https://github.com/janesma/fips.  It will publish metrics data over
-   a socket for grafips display
+   a socket for grafips display.  [[building fips]]
  - kernel: build Robert Bragg's kernel which provides the counter data
    for Haswell (only).  Use wip/rib/oa-hsw-stable branch for 3.19 at
    https://github.com/rib/linux
