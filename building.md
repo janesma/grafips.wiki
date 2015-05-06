@@ -14,6 +14,15 @@ Please let me know if this list needs to be improved:
  - libgtest-dev
  - libgles2-mesa-dev
 
+In addition to the build dependencies, the following debian packages
+are required to run: 
+ - qml-module-qtquick-layouts
+ - qml-module-qtquick-dialogs
+ - qml-module-qtquick-controls
+ - qml-module-qtquick-privatewidgets
+ - qml-module-qt-labs-folderlistmodel
+ - qml-module-qt-labs-settings
+
 Other dependecies.  At the moment grafips relies on the Intel-only teamforge repository, but that
 should change soon:
  - fips: build my publisher branch of fips at:
