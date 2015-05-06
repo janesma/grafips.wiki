@@ -1,0 +1,1 @@
+Fips doesn't have a good way to check that both the i386 and x86_64 variants of protocol buffers are installed.  It will tell you if you are missing the native version.  Both architectures are required.
