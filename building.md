@@ -23,8 +23,7 @@ are required to run:
  - qml-module-qt-labs-folderlistmodel
  - qml-module-qt-labs-settings
 
-Other dependecies.  At the moment grafips relies on the Intel-only teamforge repository, but that
-should change soon:
+Other dependecies:
  - fips: build my publisher branch of fips at:
    https://github.com/janesma/fips.  It will publish metrics data over
    a socket for grafips display.  [[building fips]]
