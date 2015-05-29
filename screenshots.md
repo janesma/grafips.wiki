@@ -10,7 +10,7 @@ Replace all pixel shaders with single glcolor assignment
 Wall-hack mode
 ![](http://i.imgur.com/HrmnXae.png)
 
-
+Exclude all geometry by setting a 1x1 scissor
 ![](http://i.imgur.com/ahHUu5p.png)
 
 Save metrics to file and graph them in libreoffice
