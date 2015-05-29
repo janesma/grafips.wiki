@@ -7,9 +7,12 @@ Replace all textures with 2x2 image:
 Replace all pixel shaders with single glcolor assignment
 ![](http://i.imgur.com/V6aBQGf.png)
 
+Wall-hack mode
 ![](http://i.imgur.com/HrmnXae.png)
+
 
 ![](http://i.imgur.com/ahHUu5p.png)
 
+Save metrics to file and graph them in libreoffice
 ![](http://i.imgur.com/bCVuUVo.png)
 
