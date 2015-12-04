@@ -14,6 +14,10 @@ Please let me know if this list needs to be improved:
  - libgtest-dev
  - libgles2-mesa-dev
 
+For convenience; on Ubuntu these can be installed as follows:
+
+`sudo apt-get install qtscript5-dev qtquick1-5-dev qtdeclarative5-dev qt5-default protobuf-compiler libprotobuf-dev libwaffle-dev libgtest-dev libgles2-mesa-dev`
+
 In addition to the build dependencies, the following debian packages
 are required to run: 
  - qml-module-qtquick-layouts
@@ -27,12 +31,12 @@ Other dependecies:
  - fips: build my publisher branch of fips at:
    https://github.com/janesma/fips.  It will publish metrics data over
    a socket for grafips display.  [[building fips]]
- - kernel: build Robert Bragg's kernel which provides the counter data
-   for Haswell (only).  Use wip/rib/oa-hsw-stable branch for 3.19 at
+ - kernel: build Robert Bragg's kernel which provides the counter data.
+   Use wip/rib/oa-next branch (based on a 4.2 kernel)
    https://github.com/rib/linux
- - libdrm:  build wip/rib/oa-hsw-stable branch at:
+ - libdrm:  build wip/rib/oa-next branch at:
    https://github.com/rib/drm
- - Mesa: build wip/rib/oa-hsw-stable at 
+ - Mesa: build wip/rib/oa-next at 
    https://github.com/rib/mesa
 
 Boot with Robert's kernel, and set LIBGL_DRIVERS_PATH and
