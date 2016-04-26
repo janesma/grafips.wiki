@@ -9,3 +9,5 @@ Grafips adds some metrics to fips, and exposes them over a socket to the Grafips
 [[TODO]]
 
 [[screenshots]]
+
+[[usage]]
