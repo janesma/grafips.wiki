@@ -14,7 +14,7 @@ Please let me know if this list needs to be improved:
  - libgtest-dev
  - libgles2-mesa-dev
 
-For convenience; on Ubuntu these can be installed as follows:
+For convenience; on Debian/Ubuntu these can be installed as follows:
 
 `sudo apt-get install qtscript5-dev qtquick1-5-dev qtdeclarative5-dev qt5-default protobuf-compiler libprotobuf-dev libwaffle-dev libgtest-dev libgles2-mesa-dev`
 
