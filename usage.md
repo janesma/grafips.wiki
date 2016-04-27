@@ -11,5 +11,5 @@ Execute the target application with fips (run as root if you want to experiment 
 
 Run Grafips, providing the same port:
 ```
-{grafips_src}/build/qqmlapp/grafips
+{exec_path}/bin/grafips
 ```
