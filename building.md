@@ -30,7 +30,7 @@ are required to run:
 Other dependecies:
  - fips: build my publisher branch of fips at:
    https://github.com/janesma/fips.  It will publish metrics data over
-   a socket for grafips display.  [[building fips]]
+   a socket for grafips display. 
  - kernel: build Robert Bragg's kernel which provides the counter data.
    Use wip/rib/oa-next branch (based on a 4.2 kernel, but rebases to 4.5)
    https://github.com/rib/linux
@@ -39,7 +39,12 @@ Other dependecies:
  - Mesa: build wip/rib/oa-next at 
    https://github.com/rib/mesa
 
+[[building fips]]
+
 [[Building Robert Bragg's drm/mesa]]
+
+Once the dependencies are in place, you can build and install grafips
+[[Building grafips]]
 
 Boot with Robert's kernel, and set LIBGL_DRIVERS_PATH and
 LD_LIBRARY_PATH before launching fips.
