@@ -9,7 +9,7 @@ Execute the target application with fips (run as root if you want to experiment 
 {exec_path}/bin/fips -p {port} {your application}
 ```
 
-Run Grafips, providing the same port:
+Run Grafips, providing the host and port where fips is running your application:
 ```
 {exec_path}/bin/grafips
 ```
