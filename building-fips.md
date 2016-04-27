@@ -10,7 +10,7 @@ It simplifies things to use the same prefix for fips, drm, and mesa installs.  R
 ```
 git clone https://github.com/janesma/fips.git
 cd fips
-./configure --prefix {exec_prefix}
+./configure --prefix={exec_prefix}
 make install
 ```
  
