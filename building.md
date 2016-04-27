@@ -32,12 +32,14 @@ Other dependecies:
    https://github.com/janesma/fips.  It will publish metrics data over
    a socket for grafips display.  [[building fips]]
  - kernel: build Robert Bragg's kernel which provides the counter data.
-   Use wip/rib/oa-next branch (based on a 4.2 kernel)
+   Use wip/rib/oa-next branch (based on a 4.2 kernel, but rebases to 4.5)
    https://github.com/rib/linux
  - libdrm:  build wip/rib/oa-next branch at:
    https://github.com/rib/drm
  - Mesa: build wip/rib/oa-next at 
    https://github.com/rib/mesa
+
+[[Building Robert Bragg's drm/mesa]]
 
 Boot with Robert's kernel, and set LIBGL_DRIVERS_PATH and
 LD_LIBRARY_PATH before launching fips.
