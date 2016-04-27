@@ -9,7 +9,7 @@ fips requires the following compile-time dependencies
 ```
 git clone https://github.com/janesma/fips.git
 cd fips
-./configure
+./configure --prefix {exec_prefix}
 make
 ```
  
