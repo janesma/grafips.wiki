@@ -4,7 +4,7 @@ For drm
 ```
 git clone -b wip/rib/oa-next https://github.com/rib/drm.git
 cd drm
-autoreconf -s
+autoreconf --install -s
 ./configure --prefix {exec_path}
 make
 cd ..
@@ -13,7 +13,6 @@ For Mesa
 ```
 git clone -b wip/rib/oa-next https://github.com/rib/mesa.git
 cd mesa
-autoreconf -s
-./configure 
+autoreconf --install -s
 PKG_CONFIG_PATH={exec_path}/lib/pkgconfig ./configure --with-egl-platforms=x11,drm,surfaceless --enable-glx-tls --enable-gles1 --enable-gles2 --with-dri-drivers=i965 --prefix {exec_path}
 ```
