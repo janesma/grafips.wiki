@@ -1,4 +1,4 @@
-If you are unfamiliar with the build process for drm/Mesa, these instructions should get you going:
+If you are unfamiliar with the build process for drm/Mesa, these instructions should get you going.  Change {exec_path} before executing the commands.
 
 For drm
 ```
