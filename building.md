@@ -44,6 +44,7 @@ Other dependecies:
 [[Building Robert Bragg's drm/mesa]]
 
 Once the dependencies are in place, you can build and install grafips
+
 [[Building grafips]]
 
 Boot with Robert's kernel, and set LIBGL_DRIVERS_PATH and
