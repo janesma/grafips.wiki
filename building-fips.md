@@ -6,7 +6,7 @@ fips requires the following compile-time dependencies
 * libgles2-mesa-dev
 * libprotobuf-dev
 
-It simplifies things to use the same prefix for fips, drm, and mesa installs.
+It simplifies things to use the same prefix for fips, drm, and mesa installs.  Replace {exec_prefix} with a path below.
 ```
 git clone https://github.com/janesma/fips.git
 cd fips
