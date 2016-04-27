@@ -1,0 +1,19 @@
+If you are unfamiliar with the build process for drm/Mesa, these instructions should get you going:
+
+For drm
+```
+git clone -b wip/rib/oa-next https://github.com/rib/drm.git
+cd drm
+autoreconf -s
+./configure --prefix {exec_path}
+make
+cd ..
+```
+For Mesa
+```
+git clone -b wip/rib/oa-next https://github.com/rib/mesa.git
+cd mesa
+autoreconf -s
+./configure 
+PKG_CONFIG_PATH={exec_path}/lib/pkgconfig ./configure --with-egl-platforms=x11,drm,surfaceless --enable-glx-tls --enable-gles1 --enable-gles2 --with-dri-drivers=i965 --prefix {exec_path}
+```
